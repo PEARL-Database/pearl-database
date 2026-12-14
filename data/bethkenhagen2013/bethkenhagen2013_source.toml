@@ -1,0 +1,25 @@
+source_id = "bethkenhagen2013"
+citation = "Bethkenhagen et al. (2013)"
+date = "2013-06-20"
+year = 2013
+title = "Equation of state and phase diagram of ammonia at high pressures from ab initio simulations"
+authors = [
+  "Mandy Bethkenhagen",
+  "Martin French",
+  "Ronald Redmer",
+]
+journal = "The Journal of Chemical Physics"
+volume = 138
+issue = 23
+article_number = "234504"
+doi = "https://doi.org/10.1063/1.4810883"
+received = "2013-03-22"
+accepted = "2013-05-29"
+
+[logistics]
+ingested_by = "Mandy Bethkenhagen"
+ingested_when = "2026-12-14"
+last_updated = "2026-12-14"
+
+[other]
+notes = "Thermal and caloric EOS of NH3 from FT-DFT-MD (VASP, PBE), Table I (Appendix B). Entry curated by the first author."

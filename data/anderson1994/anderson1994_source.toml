@@ -1,0 +1,19 @@
+source_id = "anderson1994"
+citation = "Anderson and Ahrens (1994)"
+year = 1994
+date = "1994-03-10"
+title = "An equation of state for liquid iron and implications for the Earth's core"
+authors = ["William W. Anderson", "Thomas J. Ahrens"]
+journal = "Journal of Geophysical Research: Solid Earth"
+volume = 99.0
+pages = "4273-4284"
+doi = "https://doi.org/10.1029/93JB03158"
+publisher_url = "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/93JB03158"
+received = "1992-10-05"
+accepted = "1993-11-05"
+
+[authorsource]
+official_archive = "https://authors.library.caltech.edu/records/k8rpn-b5w21"
+
+[other]
+notes = "Issue B3. AGU paper 93JB03158. Revised 1993-09-20. Appendix C (p. 4283) gives the final liquid Fe EOS. Tables 1–4 compile literature data, derived constraints and preliminary fits."

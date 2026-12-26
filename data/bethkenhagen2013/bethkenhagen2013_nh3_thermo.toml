@@ -1,0 +1,68 @@
+source_id = "bethkenhagen2013"
+
+[science]
+material = "ammonia"
+formula = "NH3"
+mixture = false
+physical_state = ["fluid", "superionic", "solid"]
+phase = ["molecular fluid", "dissociated fluid", "superionic", "rotationally disordered solid (phase III)"]
+crystal = "fcc (nitrogen sublattice in the superionic and rotationally disordered phases)"
+type = "simulation"
+method = "PBE-GGA DFT molecular dynamics"
+notes = "FT-DFT-MD with VASP 4.6, PAW pseudopotentials (H; N with 5 valence electrons), PBE exchange-correlation functional, 32 NH3 molecules in periodic boundary conditions, 1000 eV plane-wave cutoff, Baldereschi mean-value point, Nose thermostat, 0.5 fs time step, 5-25 ps runs after equilibration. Ions are classical; the internal energy includes a harmonic vibrational (nuclear quantum) correction computed from the ab initio power spectra S_vv(nu, rho, T); no corresponding pressure correction was applied (found negligible). Solid and superionic runs were started from an fcc nitrogen lattice in a fixed-shape box, so hcp could not form. Per-point phase assignment is given graphically in Fig. 1 and is not tabulated here."
+
+[validity]
+min_p = 3.09e8
+max_p = 3.332e11
+min_t = 500.0
+max_t = 10000.0
+min_rho = 500.0
+max_rho = 3000.0
+range_type = "calculated extrema of the source data (Table I)"
+
+[columns.rho]
+header = "rho[kg/m^3]"
+unit = "kg/m^3"
+status = "reported, converted"
+source_column = "rho (g/cm3)"
+conversion = "rho_kgm3 = rho_gcm3 * 1e3"
+
+[columns.P]
+header = "P[Pa]"
+unit = "Pa"
+status = "reported, converted"
+source_column = "p (GPa)"
+conversion = "P_Pa = P_GPa * 1e9"
+
+[columns.T]
+header = "T[K]"
+unit = "K"
+status = "reported"
+source_column = "T (K)"
+
+[columns.u]
+header = "u[J/kg]"
+unit = "J/kg"
+status = "reported, converted"
+source_column = "u (kJ/g)"
+conversion = "u_Jkg = u_kJg * 1e6"
+notes = "Specific internal energy including the vibrational correction u_vv^vc. The energy zero is that of the VASP/PAW total energy, not a physical reference state, so absolute values are not directly comparable with other EOS without a reference shift; energy differences (e.g. Hugoniot calculations) are unaffected. Appendix B states the caloric EOS is of the same quality as the pressure."
+
+[data]
+type = "simulation rho-T-P-u"
+source_location = "Appendix B, Table I, pp. 234504-7 and 234504-8"
+raw_file = "bethkenhagen2013_table1_thermo_raw.dat"
+standardized_file = "bethkenhagen2013_nh3_thermo.dat"
+conversion_script = "bethkenhagen2013_nh3_thermo.py"
+delimiter = "\t"
+row_count = 93
+row_order = "grouped by isotherm (500 K to 10000 K), increasing density within each isotherm"
+column_order = ["rho[kg/m^3]", "P[Pa]", "T[K]", "u[J/kg]"]
+phase_assignment_status = "not tabulated; see Fig. 1 of the source"
+
+[uncertainty]
+dP = "2% (convergence), up to 5% for asterisked points"
+status = "stated in Appendix B"
+
+[other]
+notes = "The raw file is a transcription of Table I in the original units, with the asterisked points marked by a trailing '# *' comment. The paper also reports Hugoniot curves (Fig. 9) and the phase diagram (Figs. 1-2), which are not included in this entry."

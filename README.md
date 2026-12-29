@@ -58,7 +58,7 @@ To add new entries or update information, there are 3 ways, ordered by preferenc
 
 ### 2. Using the entry generation tool
   - Generate database (TOML) files using our online form [https://pearl-database.github.io/pearl-database/contribute/](https://pearl-database.github.io/pearl-database/contribute/): source, eos and thermo TOMLs described above.
-  - Submit all files (TOML, data, raw data, scripts) to our [entry submission form](https://docs.google.com/forms/d/e/1FAIpQLScR4fNirf2lpNXJzT7LR9QnPyNEUe-cHPtKRDgcdf-fwbU4jA/viewform?usp=header) or by [email to us](thepearldatabase@gmail.com).
+  - Submit all files (TOML, data, raw data, scripts) **as a single archive** to our [entry submission form](https://docs.google.com/forms/d/e/1FAIpQLScR4fNirf2lpNXJzT7LR9QnPyNEUe-cHPtKRDgcdf-fwbU4jA/viewform?usp=header) or by [email to us](thepearldatabase@gmail.com).
 
 ### 3. Using the content request form
 If you want to contribute to PEARL but unsure how to proceed, you can send us a [content request](https://docs.google.com/forms/d/e/1FAIpQLSftstLjyRFI_QHUJcg1xsdBVSfIpkdVIdQBl1ou_xs0jy_R4Q/viewform?usp=header), and we will do our best to assist you. Leaving your email address will allow us to follow-up with your request and make the process more efficient.

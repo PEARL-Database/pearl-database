@@ -32,7 +32,7 @@ In this repository you will find:
 
 In the [data](data/) folder, each entry is structured as follows:
 - One folder per peer-reviewed paper, named following the AAS Journals author-year convention. For example: wolf2015, wolfbower2018, chabrier2021a, etc. The name of the folder is the `source_id`.
-- One `{source_id}_source.toml` containing bibliogrpahic information about the source.
+- One `{source_id}_source.toml` containing bibliographic information about the source.
 - For every equation of state, one `{source_id}_{label}_eos.toml`, where `label` is a short text describing the eos.
 - For every thermodynamic dataset, one `{source_id}_{label}_thermo.toml` and its corresponding `{source_id}_{label}_thermo.dat` files, where `label` is a short text describing the dataset.
 - Raw datasets named as `{source_id}_{label}_thermo_raw.{extension}`. The database does not read these files, so these can be human-readable files, binary, pdf, archives, excel spreadsheets, etc.

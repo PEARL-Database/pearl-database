@@ -1,6 +1,6 @@
 # Thermodynamic database of material properties
 
-<img height="200" alt="PEARL_logo_dark" src="https://github.com/user-attachments/assets/860234ca-4dd9-48e2-b90a-0b4fe088c0f5" />
+<img height="200" alt="PEARL_logo_dark_cleaned" src="https://github.com/user-attachments/assets/8afcec23-4354-457d-ac54-15720b164157" />
 
 This repository is the *backend* of the thermodynamic database of material properties for planetary modelling. The purpose of the database is to collect **thermodynamic properties of materials** and **equations of state (EOS)** that exist in the literature.
 

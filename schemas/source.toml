@@ -6,66 +6,66 @@ description = "Bibliographic metadata for one publication."
 
 [fields."source_id"]
 type = "string"
-description = "Source identifier linking source, EOS, and thermo files."
+description = "Source identifier for the peer-reviewed publication. Used as folder name, and in the names of all files. Built following the author-year convention (wolf2015, wolfbower2018, chabrier2021a, etc.)."
 unit = "—"
 required = true
-example = "template2026"
+example = "hakim2018"
 
 [fields."citation"]
 type = "string"
-description = "Author-year citation for the publication."
+description = "Author-year citation for the publication as it would appear in a paper."
 unit = "—"
 required = true
-example = "Author et al. (2026)"
+example = "Hakim et al. (2018)"
 
 [fields."year"]
 type = "integer"
-description = "Publication year."
+description = "Publication year in YYY-MM-DD format."
 unit = "—"
 required = true
-example = 2026
+example = 2018
 
 [fields."date"]
 type = "string"
-description = "Publication date."
+description = "Publication date in YYY-MM-DD format."
 unit = "—"
 required = false
-example = "2026-10-23"
+example = "2018-05-25"
 
 [fields."title"]
 type = "string"
 description = "Title of the publication."
 unit = "—"
 required = true
-example = "Equation of state of H2O"
+example = "A new ab initio equation of state of hcp-Fe..."
 
 [fields."authors"]
 type = "string"
-description = "List of authors."
+description = "List of authors in Python list format."
 unit = "—"
 required = false
-example = ["Andréa Dupont","Camille Dupond"]
+example = ["Kaustubh Hakim", "Attilio Rivoldini", "Tim Van Hoolst", "Stefaan Cottenier", "Jan Jaeken", "Thomas Chust", "Gerd Steinle-Neumann"]
 
 [fields."journal"]
 type = "string"
 description = "Journal name."
 unit = "—"
 required = false
-example = "The Astrophysical Journal"
+example = "Icarus"
 
 [fields."volume"]
 type = "float"
 description = "Volume number."
 unit = "—"
 required = false
-example = 123
+example = 313
 
 [fields."issue"]
 type = "float"
 description = "Issue number."
 unit = "—"
 required = false
-example = 12
+example = 0
 
 [fields."article_number"]
 type = "string"
@@ -79,21 +79,21 @@ type = "string"
 description = "Page numbers."
 unit = "—"
 required = false
-example = ""
+example = "61-78"
 
 [fields."bibcode"]
 type = "string"
-description = "Article number."
+description = "Bibcode provided by scixplorer."
 unit = "—"
 required = false
-example = ""
+example = "2018Icar..313...61H"
 
 [fields."doi"]
 type = "string"
 description = "Publication DOI URL beginning with https://doi.org/."
 unit = "—"
 required = true
-example = "https://doi.org/10.1234/example"
+example = "https://doi.org/10.1016/j.icarus.2018.05.005"
 format = "doi-url"
 
 [fields."publisher_url"]
@@ -101,7 +101,7 @@ type = "string"
 description = "Link to the article from publisher."
 unit = "—"
 required = false
-example = ""
+example = "https://www.sciencedirect.com/science/article/pii/S0019103517305602"
 
 [fields."supplement_url"]
 type = "string"
@@ -112,7 +112,7 @@ example = ""
 
 [fields."ads"]
 type = "string"
-description = "Link to the ADS entry."
+description = "Link to the scixplorer entry."
 unit = "—"
 required = false
 example = ""
@@ -122,7 +122,7 @@ type = "string"
 description = "Link to the Science Explorer entry (scixplorer.org)."
 unit = "—"
 required = false
-example = ""
+example = "https://scixplorer.org/abs/2018Icar..313...61H/abstract"
 
 [fields."dataset_version"]
 type = "string"
@@ -133,17 +133,17 @@ example = ""
 
 [fields."received"]
 type = "string"
-description = "Date the paper was received."
+description = "Date the paper was received in YYY-MM-DD format."
 unit = "—"
 required = false
-example = ""
+example = "2017-08-02"
 
 [fields."accepted"]
 type = "string"
-description = "Date the paper was accepted."
+description = "Date the paper was accepted in YYY-MM-DD format."
 unit = "—"
 required = false
-example = ""
+example = "2018-05-09"
 
 [fields."pmid"]
 type = "string"
@@ -227,7 +227,7 @@ type = "string"
 description = "Collaborator who made the pull request to add the entry to the database."
 unit = "—"
 required = false
-example = ""
+example = "Artem Aguichine"
 
 [fields."logistics.reviewed_by"]
 type = "string"
@@ -248,7 +248,7 @@ type = "string"
 description = "Date when the entry was last updated."
 unit = "—"
 required = false
-example = ""
+example = "2026-12-30"
 
 [fields."files.raw_supplement"]
 type = "string"

@@ -9,7 +9,7 @@ type = "string"
 description = "Source identifier linking source, EOS, and thermo files."
 unit = "—"
 required = true
-example = "template2026"
+example = "hakim2018"
 
 [fields."science.material"]
 type = "string"
@@ -40,7 +40,7 @@ type = "boolean"
 description = "The chemical formula is that of a free mixture, as opposed to a specific molecule/phase."
 unit = "—"
 required = false
-example = true
+example = false
 allow_list = true
 
 [fields."science.physical_state"]
@@ -56,7 +56,7 @@ type = "string"
 description = "Material phase name."
 unit = "—"
 required = false
-example = "olivine"
+example = "epsilon"
 allow_list = true
 
 [fields."science.crystal"]
@@ -72,7 +72,7 @@ type = "string"
 description = "Complete description of the internal symmetry of the crystal."
 unit = "—"
 required = false
-example = "Pbcn"
+example = "hP2"
 allow_list = true
 
 [fields."science.mineral"]
@@ -80,7 +80,7 @@ type = "string"
 description = "Mineral from which the sample was obtained."
 unit = "—"
 required = false
-example = "olivine"
+example = "iron"
 allow_list = true
 
 [fields."science.method"]
@@ -88,7 +88,7 @@ type = "string"
 description = "Experimental or computational method."
 unit = "—"
 required = false
-example = "DAC"
+example = "Density functional theory (DFT)"
 allow_list = true
 
 [fields."science.notes"]
@@ -104,14 +104,14 @@ type = "float"
 description = "Minimum pressure of the EOS validity range."
 unit = "Pa"
 required = false
-example = 1.0
+example = 234.4e9
 
 [fields."validity.max_p"]
 type = "float"
 description = "Maximum pressure of the EOS validity range."
 unit = "Pa"
 required = false
-example = 1000000000.0
+example = 10.0e12
 
 [fields."validity.min_t"]
 type = "float"
@@ -183,6 +183,13 @@ unit = "—"
 required = true
 example = "fit"
 
+[fields."description.representation"]
+type = "string"
+description = "Variables used for the EOS representation in the format XYZt -> X(Y,Z,t)."
+unit = "—"
+required = true
+example = "pvmolt"
+
 [sections.description]
 description = "Description of the EOS in terms of type and methodology."
 
@@ -198,7 +205,7 @@ type = "boolean"
 description = "Whether the EOS includes a thermal component."
 unit = "—"
 required = false
-example = true
+example = false
 
 [fields."description.thermal_type"]
 type = "string"

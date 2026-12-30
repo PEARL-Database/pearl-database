@@ -2,3 +2,19 @@ source_id = "hakim2018"
 citation = "Hakim et al. 2018"
 year = 2018
 doi = "https://doi.org/10.1016/j.icarus.2018.05.005"
+
+date = "2018-05-25"
+title = "A new ab initio equation of state of hcp-Fe and its implication on the interior structure and mass-radius relations of rocky super-Earths"
+authors = ["Kaustubh Hakim", "Attilio Rivoldini", "Tim Van Hoolst", "Stefaan Cottenier", "Jan Jaeken", "Thomas Chust", "Gerd Steinle-Neumann"]
+journal = "Icarus"
+volume = 313
+pages = "61-78"
+bibcode = "2018Icar..313...61H"
+publisher_url = "https://www.sciencedirect.com/science/article/pii/S0019103517305602"
+scix = "https://scixplorer.org/abs/2018Icar..313...61H/abstract"
+received = "2017-08-02"
+accepted = "2018-05-09"
+
+[logistics]
+ingested_by = "Artem Aguichine"
+last_updated = "2026-12-30"

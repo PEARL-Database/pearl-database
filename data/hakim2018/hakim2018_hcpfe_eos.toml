@@ -2,7 +2,9 @@ source_id = "hakim2018"
 
 [science]
 material = "iron"
+alt_name = ["metallic iron"]
 formula = "Fe"
+mixture = false
 physical_state = "solid"
 phase = "epsilon"
 crystal = "hcp"

@@ -3,7 +3,11 @@ source_id = "hakim2018"
 [science]
 material = "iron"
 formula = "Fe"
-phase = "gamma"
+alt_name = ["metallic iron"]
+phase = "epsilon"
 crystal = "hcp" 
 physical_state = "solid"
-method = "DFT"
+method = "Density functional theory (DFT)"
+
+[data]
+file = "hakim2018_hcpfe_thermo.dat"

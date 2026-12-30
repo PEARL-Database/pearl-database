@@ -2,6 +2,7 @@
   font: 100%/1.55 system-ui, sans-serif;
   color: #162c33;
   background: #fff;
+  --selected-bg: #e5f1ed;
   --accent: #146253;
   --line: #cedad7;
 }
@@ -13,7 +14,7 @@ a { color: var(--accent); }
 button, input, select, textarea { font: inherit; color: inherit; }
 button { cursor: pointer; background: white; border: 1px solid var(--line); border-radius: .4rem; padding: .35rem .75rem; }
 [role=tab] { border-color: transparent; border-radius: .4rem .4rem 0 0; }
-[role=tab][aria-selected=true] { background: #e5f1ed; color: var(--accent); font-weight: 650; }
+[role=tab][aria-selected=true] { background: var(--selected-bg); color: var(--accent); font-weight: 650; }
 :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
 details { border-top: 1px solid var(--line); padding: .75rem 0; }
 summary { cursor: pointer; font-weight: 650; }
@@ -25,7 +26,10 @@ label { font-weight: 600; overflow-wrap: anywhere; }
 .help span { display: none; position: absolute; z-index: 1; top: 100%; inset-inline-end: 0; width: min(15rem, 65vw); padding: .55rem .7rem; border-radius: .35rem; background: #162c33; color: white; font-size: .9rem; overflow-wrap: anywhere; }
 .help:hover span, .help:focus-within span { display: block; }
 input, select, textarea { display: block; width: 100%; padding: .45rem .55rem; border: 1px solid #879d97; border-radius: .35rem; background: white; }
-textarea { min-height: 3rem; resize: vertical; }
+input::placeholder, textarea::placeholder,
+select.has-example:has(option[value=""]:checked) { color: #92999e; opacity: 1; }
+select.has-example option { color: #263634; }
+textarea { min-height: 3rem; resize: vertical; field-sizing: content; }
 .row { display: flex; flex-wrap: wrap; gap: .55rem; align-items: end; margin: .65rem 0; }
 .row > .field { flex: 1 1 9rem; margin: 0; }
 .row > button { margin-bottom: .1rem; }
@@ -53,10 +57,32 @@ textarea { min-height: 3rem; resize: vertical; }
 }
 .field-caption { padding-block: .25rem; }
 .field:not(.field-wide) > :is(input, select, textarea) {
-  width: min(100%, 16rem);
+  flex: 1 1 30rem;
+  min-width: 0;
   padding: .25rem .45rem;
 }
 .field:not(.field-wide) > textarea { min-height: 2rem; }
 .field:not(.field-wide) > :nth-child(n + 3) { flex-basis: 100%; }
 .field:not(.field-wide) > button { flex-basis: auto; }
 .row > .field { flex-basis: 100%; }
+
+.doi-lookup {
+  display: grid;
+  gap: .6rem;
+  margin-bottom: 1rem;
+  padding: 1rem;
+  border: 1px solid var(--line);
+  border-radius: .75rem;
+  background: var(--selected-bg);
+}
+.doi-lookup input { min-width: 0; }
+.doi-lookup button { justify-self: start; background: var(--accent); color: white; }
+.doi-lookup button:disabled { opacity: .65; cursor: wait; }
+.doi-lookup [role=status]:empty { display: none; }
+.doi-lookup .success { color: var(--accent); }
+
+.id-check { font-size: .9rem; color: #455d60; }
+.id-check:empty { display: none; }
+.id-check.success { color: var(--accent); }
+.id-check.collision { color: #894900; }
+.id-check button { padding: .1rem .5rem; }

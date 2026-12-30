@@ -16,6 +16,8 @@ def build(output):
     template = (ASSETS / "index.html").read_text(encoding="utf-8")
     page = (
         template
+        # Only the unbuilt template should redirect to the local preview.
+        .replace('  <meta http-equiv="refresh" content="0; url=../../docs/build/html/contribute/index.html">\n', "")
         .replace("<!-- FORM_STYLE -->", (ASSETS / "style.css").read_text(encoding="utf-8"))
         .replace("<!-- FORM_SCRIPT -->", (ASSETS / "form.js").read_text(encoding="utf-8"))
         .replace("<!-- FORM_SCHEMAS -->", schema_json)

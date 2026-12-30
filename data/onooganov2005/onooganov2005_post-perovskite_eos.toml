@@ -1,0 +1,52 @@
+source_id = "onooganov2005"
+
+[science]
+material = "magnesium metasilicate"
+formula = "MgSiO3"
+physical_state = "solid"
+phase = "post-perovskite"
+space_group = "Cmcm"
+method = "GGA PAW DFT and ab initio molecular dynamics"
+
+[description]
+type = "fit"
+cold_type = "BM3"
+thermal_exist = true
+thermal_type = "classical Mie-Gruneisen with volume-dependent Gruneisen parameter"
+
+[validity]
+range_type = "AIMD sampling/calibration domain reported by Ono & Oganov 2005; not an author-recommended extrapolation range"
+min_p = 0.0
+max_p = 160e9
+min_t = 1000.0
+max_t = 5000.0
+
+[parameters]
+T_0 = 2500.0
+V_2500 = 2.6361469516343e-05
+K_2500 = 166.911e9
+K_2500_prime = 4.473
+dK_dT_at_P = -0.0414e9
+dK_prime_dT_at_P = 0.000318
+gamma_0 = 1.553
+gamma_inf = 1.114
+beta = 4.731
+V_gamma_ref = 2.524330853073e-05
+pressure_shift = -11.2e9
+thermal_expansion_at_0_gpa_a = 3.07e-5
+thermal_expansion_at_0_gpa_b = 0.0
+thermal_expansion_at_0_gpa_c = 3.86e-12
+thermal_expansion_at_130_gpa_a = 1.17e-5
+thermal_expansion_at_130_gpa_b = 3.09e-10
+thermal_expansion_at_130_gpa_c = 0.0
+V_2500_cell_angstrom3 = 175.097e-30
+V_gamma_ref_cell_angstrom3 = 167.67e-30
+Z_formula_units_per_cell = 4
+
+[equations]
+gamma_volume = "gamma(V) = gamma_inf + (gamma_0 - gamma_inf) * (V / V_gamma_ref)^beta"
+thermal_pressure = "P(V,T) = P_static(V) + gamma(V) * 3*n*R*T / V"
+thermal_expansion = "alpha(T) = a + b*T + c*T^2"
+
+[other]
+notes = "The KLB-1 peridotite portion of Table 3 is intentionally omitted."
